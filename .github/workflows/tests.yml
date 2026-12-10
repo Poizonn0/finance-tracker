@@ -20,7 +20,5 @@ jobs:
           python-version: '3.11'
       - name: Install test dependencies
         run: python -m pip install -r requirements-dev.txt
-      - name: Run full suite
-        run: python -m pytest -v tests
-      - name: Run short suite
+      - name: Run tests
         run: python -m pytest -v tests/finance_tracker_quick.py

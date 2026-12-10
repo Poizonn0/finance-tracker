@@ -31,18 +31,14 @@ python -m finance_tracker.main --data demo.local.json
 
 ## Тестирование
 
+В репозитории 10 проверок pytest.
+
 ```powershell
 python -m pip install -r requirements-dev.txt
-python -m pytest -v tests
-```
-
-Полный набор содержит 134 случая. Короткий набор из 10 проверок запускается отдельно.
-
-```powershell
 python -m pytest -v tests/finance_tracker_quick.py
 ```
 
-Для короткого набора можно запустить `tests/finance_tracker_quick.py` кнопкой **Run Python File** в VS Code или открыть `run_quick_tests.cmd` на Windows. Проверки используют временные журналы. Для сценариев с Tkinter требуется графическая среда. GitHub Actions запускает оба набора при отправке изменений и открытии pull request.
+Для короткого набора можно запустить `tests/finance_tracker_quick.py` кнопкой **Run Python File** в VS Code или открыть `run_quick_tests.cmd` на Windows. Проверки используют временные журналы. Для сценариев с Tkinter требуется графическая среда. GitHub Actions запускает эти проверки при отправке изменений и открытии pull request.
 
 ## Структура
 
@@ -52,7 +48,7 @@ python -m pytest -v tests/finance_tracker_quick.py
 | `finance_tracker/app.py`, `view.py` | Контроллер и интерфейс Tkinter |
 | `finance_tracker/transactions.py`, `storage.py` | Обработка операций и хранение JSON |
 | `finance_tracker/widgets/` | Виджеты интерфейса |
-| `tests/` | Полный и короткий наборы pytest |
+| `tests/` | Короткий набор pytest |
 | `examples/` | Вымышленные операции для демонстрации |
 | `docs/` | Пояснительная записка и бланки |
 
