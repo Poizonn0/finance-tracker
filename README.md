@@ -57,4 +57,4 @@ python -m pytest -v tests/finance_tracker_quick.py
 - [Пояснительная записка с листом задания](docs/report.docx)
 - [Титульный лист](docs/title-page.pdf)
 - [Лист задания](docs/assignment.pdf)
-- [Бланк справки о проверке оригинальности](docs/originality-form.pdf)
+- [Справка о проверке оригинальности](docs/originality-form.pdf)
